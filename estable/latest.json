@@ -1,0 +1,18 @@
+{
+ "producto": "SoftvSecurityServices",
+ "canal": "estable",
+ "version": "6.0",
+ "act": 1,
+ "fecha": "2026-12-12T20:55:12Z",
+ "notas": "Instalador de Windows (SoftvSecurityServices_Setup_6.0_act1.exe): doble clic, en español, pide administrador, aparece en Agregar o quitar programas con su desinstalador (pregunta si conservar historial y configuración).\nLanzador sin PowerShell visible (SoftvSecurityServices.exe) con icono y elevación; los accesos directos ya no abren consolas.\nActualizaciones desde GitHub (opciones 20, 21 y 22 en Herramienta): modo avisar y aprobar (predeterminado), automático a una hora fija o manual; canal estable o de pruebas; proxy.\nSolo se aceptan versiones firmadas (RSA 3072) por Softv & ei! México, con anti-retroceso, origen oficial por HTTPS, huella SHA-256 y extracción segura. La instalación corre aparte, espera a que se cierre la ventana, conserva respaldo y revierte sola si falla; luego reabre el programa.\nEl monitor revisa cada 6 h, avisa una vez por versión y reporta el resultado de cada actualización; una firma inválida genera alerta Alta.\nCódigo en GitHub con pruebas automáticas (PowerShell 7, Windows PowerShell 5.1 real y backend) y compilación del instalador en cada cambio.",
+ "paquete": {
+  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.0/act1/SoftvSecurityServices_V6.0_act1.zip",
+  "sha256": "0c00ce3fe99ef302431465437486b6efc96b654b40ec03585b32762b0c033fa2",
+  "tamano": 248736
+ },
+ "instalador": {
+  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.0/act1/SoftvSecurityServices_Setup_6.0_act1.exe",
+  "sha256": "ab0a9b9fb6b6a53c6daf37fa11214af93e00958712f84b3bdfc36364ac83c41b",
+  "tamano": 330859
+ }
+}
