@@ -1,22 +1,19 @@
 {
  "producto": "SoftvSecurityApp",
- "codigo": 1,
- "version": "1.0.0",
- "obligatoria": false,
- "fecha": "2026-12-12T22:25:03Z",
+ "codigo": 2,
+ "version": "1.0.1",
+ "obligatoria": true,
+ "fecha": "2026-12-12T23:50:10Z",
  "notas": [
-  "Primera versión de la app Softv Security para Android",
-  "Presentación animada al abrir: escudo, radar y saludo",
-  "Mis servidores en vivo: latido, calificación y pendientes críticos por empresa",
-  "Agregar servidores escaneando el QR de la opción 24 (varios celulares por servidor)",
-  "Interfaz remota: resumen, incidentes con análisis de IA y consultas de solo lectura",
-  "Avisos al celular por prioridad y bloqueo con huella",
-  "Actualización automática desde GitHub, firmada y verificada"
+  "La app ahora trabaja con el servidor propio de Softv & ei! México (sin costo de nube)",
+  "Nuevo proyecto de nube Softv Security Services",
+  "Avisa si un QR es de otro servidor",
+  "Mensajes más claros cuando no hay conexión"
  ],
  "apk": {
-  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/android/1.0.0/SoftvSecurity.apk",
-  "sha256": "5f531ad4da7f624cbc0ae2d1e31713210433f088b6a1993e63f9161d3622cd4e",
-  "tamano": 3643194,
+  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/android/1.0.1/SoftvSecurity.apk",
+  "sha256": "3a0570f80734a732cd5086e4dc340f2cb64ba5ea9fdbbafa552d8b36c564e20f",
+  "tamano": 3491480,
   "certSha256": "dbc0f52bf24b0511e1503a64ac6cee723bc688fbbfb285532f6973001ba22118"
  }
 }
