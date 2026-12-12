@@ -1,18 +1,18 @@
 {
  "producto": "SoftvSecurityServices",
  "canal": "estable",
- "version": "6.0",
+ "version": "6.1",
  "act": 1,
- "fecha": "2026-12-12T20:55:12Z",
- "notas": "Instalador de Windows (SoftvSecurityServices_Setup_6.0_act1.exe): doble clic, en español, pide administrador, aparece en Agregar o quitar programas con su desinstalador (pregunta si conservar historial y configuración).\nLanzador sin PowerShell visible (SoftvSecurityServices.exe) con icono y elevación; los accesos directos ya no abren consolas.\nActualizaciones desde GitHub (opciones 20, 21 y 22 en Herramienta): modo avisar y aprobar (predeterminado), automático a una hora fija o manual; canal estable o de pruebas; proxy.\nSolo se aceptan versiones firmadas (RSA 3072) por Softv & ei! México, con anti-retroceso, origen oficial por HTTPS, huella SHA-256 y extracción segura. La instalación corre aparte, espera a que se cierre la ventana, conserva respaldo y revierte sola si falla; luego reabre el programa.\nEl monitor revisa cada 6 h, avisa una vez por versión y reporta el resultado de cada actualización; una firma inválida genera alerta Alta.\nCódigo en GitHub con pruebas automáticas (PowerShell 7, Windows PowerShell 5.1 real y backend) y compilación del instalador en cada cambio.",
+ "fecha": "2026-12-12T21:26:39Z",
+ "notas": "Vincular celulares con código QR (24): un código sirve para varios celulares (límite de usos configurable, 1 a 50) y vence solo (5 min a 24 h). Cada agente inicia sesión en la app y escanea: el servidor aparece en su lista junto con todos los demás que tenga vinculados, de una o varias empresas. Funciona sin Internet en el navegador del servidor (librería QR incluida).\nPermisos por código: lector (ve alertas, estado y vista remota) u operador (además pide consultas remotas y atiende incidentes). Un código nunca concede administrador.\nAcceso por servidor: quien se vincula por QR solo ve, recibe alertas y opera los servidores que escaneó; los administradores de la empresa ven todos.\nCelulares vinculados (29): códigos activos y personas con acceso; revocar un código o quitar el acceso a alguien al momento.\nVista remota: el servidor publica cada 15 min (configurable) su calificación, pendientes, amenazas y protección para que la app muestre su \"interfaz remota\". Sin secretos.\nConsultas remotas desde la app (69): 17 consultas del catálogo (estado, incidentes, panel, reporte, amenazas, webshells, antivirus rápido/completo/sitios, parches, Defender, persistencia, red, Doctor de Windows Update, versión, nube, IA). Nada que modifique el servidor. Apagadas por defecto; el servidor elige cuáles acepta. Cada orden la pide un operador autenticado con acceso a ese servidor, vence en 10 min, se entrega una sola vez, corre en un proceso aparte sin preguntas, devuelve su resultado firmado (sin secretos), avisa al celular de quien la pidió y queda en la auditoría y en el historial local.\nBackend: canje de códigos, órdenes, resultados y vista remota; reglas de Firestore por servidor; avisos al celular solo de sus servidores; 12 pruebas de seguridad.",
  "paquete": {
-  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.0/act1/SoftvSecurityServices_V6.0_act1.zip",
-  "sha256": "0c00ce3fe99ef302431465437486b6efc96b654b40ec03585b32762b0c033fa2",
-  "tamano": 248736
+  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.1/act1/SoftvSecurityServices_V6.1_act1.zip",
+  "sha256": "567ec08a8272d2b65d19032371421318cef700fa899002391341528b3540e158",
+  "tamano": 269834
  },
  "instalador": {
-  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.0/act1/SoftvSecurityServices_Setup_6.0_act1.exe",
-  "sha256": "ab0a9b9fb6b6a53c6daf37fa11214af93e00958712f84b3bdfc36364ac83c41b",
-  "tamano": 330859
+  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.1/act1/SoftvSecurityServices_Setup_6.1_act1.exe",
+  "sha256": "1177284c7495cd88e4731e9d3d928e1e99e34923d67d4de38e111fba5630597f",
+  "tamano": 346581
  }
 }
