@@ -1,19 +1,18 @@
 {
  "producto": "SoftvSecurityApp",
- "codigo": 2,
- "version": "1.0.1",
+ "codigo": 3,
+ "version": "1.1.0",
  "obligatoria": true,
- "fecha": "2026-12-12T23:50:10Z",
+ "fecha": "2026-12-13T06:09:38Z",
  "notas": [
-  "La app ahora trabaja con el servidor propio de Softv & ei! México (sin costo de nube)",
-  "Nuevo proyecto de nube Softv Security Services",
-  "Avisa si un QR es de otro servidor",
-  "Mensajes más claros cuando no hay conexión"
+  "Control real: actualizar Softv y Windows, reiniciar el servidor o un servicio, firmas de Defender y bloquear/desbloquear IPs, con avance en vivo.",
+  "Detecta \"Windows apagado\" y \"Reiniciando\" con una sola alerta y avisa cuando vuelve.",
+  "Avance de la actualización de Softv en el servidor visible en la app."
  ],
  "apk": {
-  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/android/1.0.1/SoftvSecurity.apk",
-  "sha256": "3a0570f80734a732cd5086e4dc340f2cb64ba5ea9fdbbafa552d8b36c564e20f",
-  "tamano": 3491480,
+  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/android/1.1.0/SoftvSecurity.apk",
+  "sha256": "6707ebb2c489a77edbfcd6849115e3454e03d7207f7a013da66f2b7564d91141",
+  "tamano": 3557016,
   "certSha256": "dbc0f52bf24b0511e1503a64ac6cee723bc688fbbfb285532f6973001ba22118"
  }
 }
