@@ -1,18 +1,18 @@
 {
  "producto": "SoftvSecurityServices",
  "canal": "estable",
- "version": "6.1",
+ "version": "6.2",
  "act": 1,
- "fecha": "2026-12-12T21:26:39Z",
- "notas": "Vincular celulares con código QR (24): un código sirve para varios celulares (límite de usos configurable, 1 a 50) y vence solo (5 min a 24 h). Cada agente inicia sesión en la app y escanea: el servidor aparece en su lista junto con todos los demás que tenga vinculados, de una o varias empresas. Funciona sin Internet en el navegador del servidor (librería QR incluida).\nPermisos por código: lector (ve alertas, estado y vista remota) u operador (además pide consultas remotas y atiende incidentes). Un código nunca concede administrador.\nAcceso por servidor: quien se vincula por QR solo ve, recibe alertas y opera los servidores que escaneó; los administradores de la empresa ven todos.\nCelulares vinculados (29): códigos activos y personas con acceso; revocar un código o quitar el acceso a alguien al momento.\nVista remota: el servidor publica cada 15 min (configurable) su calificación, pendientes, amenazas y protección para que la app muestre su \"interfaz remota\". Sin secretos.\nConsultas remotas desde la app (69): 17 consultas del catálogo (estado, incidentes, panel, reporte, amenazas, webshells, antivirus rápido/completo/sitios, parches, Defender, persistencia, red, Doctor de Windows Update, versión, nube, IA). Nada que modifique el servidor. Apagadas por defecto; el servidor elige cuáles acepta. Cada orden la pide un operador autenticado con acceso a ese servidor, vence en 10 min, se entrega una sola vez, corre en un proceso aparte sin preguntas, devuelve su resultado firmado (sin secretos), avisa al celular de quien la pidió y queda en la auditoría y en el historial local.\nBackend: canje de códigos, órdenes, resultados y vista remota; reglas de Firestore por servidor; avisos al celular solo de sus servidores; 12 pruebas de seguridad.",
+ "fecha": "2026-12-13T05:54:28Z",
+ "notas": "Control real desde la app (además de las consultas): actualizar Softv, instalar actualizaciones de Windows (con avance por parche y reinicio opcional), reiniciar el servidor (crítico: hay que escribir su nombre para confirmar), cancelar el reinicio, reiniciar un servicio, actualizar firmas de Defender y bloquear o desbloquear una IP con vencimiento.\nAvance en vivo: cada acción reporta su progreso (porcentaje y etapa) y la app lo muestra en tiempo real; el resultado llega firmado.\nCandados: solo operadores o administradores; el servidor decide cuáles acepta (opción 69, marcadas con ⚡); los parámetros se validan otra vez en el servidor; los servicios esenciales de Windows y del agente nunca se reinician; no se bloquea la IP de quien administra por escritorio remoto o WinRM; todo queda en incidentes, bitácora y auditoría.\nAl actualizar a 6.2 se activan las acciones de control en servidores que ya tenían órdenes remotas, excepto reiniciar, que se activa a mano en la opción 69.\nApagado detectado al instante: al apagarse Windows de forma ordenada, el servidor avisa a la nube y la app lo marca \"Apagado\" con una sola alerta; al volver, un solo aviso de regreso. Si se apaga sin aviso (corte de luz o de red), la nube lo detecta en unos 5 minutos. Un reinicio pedido desde la app no genera alarma, salvo que no regrese en 15 minutos.\nAutoactualización al instante y visible: el modo predeterminado ahora es automático en cuanto sale (revisa cada hora). Si la ventana está abierta muestra la barra de avance, avisa 30 s antes, se cierra sola y se vuelve a abrir al terminar. El avance también se ve en la app. Quien eligió manual lo conserva.",
  "paquete": {
-  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.1/act1/SoftvSecurityServices_V6.1_act1.zip",
-  "sha256": "567ec08a8272d2b65d19032371421318cef700fa899002391341528b3540e158",
-  "tamano": 269834
+  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.2/act1/SoftvSecurityServices_V6.2_act1.zip",
+  "sha256": "7ace54b298dd680258d3710ea30f759f106c3e9e1348f563e280060519506ab8",
+  "tamano": 279785
  },
  "instalador": {
-  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.1/act1/SoftvSecurityServices_Setup_6.1_act1.exe",
-  "sha256": "1177284c7495cd88e4731e9d3d928e1e99e34923d67d4de38e111fba5630597f",
-  "tamano": 346581
+  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.2/act1/SoftvSecurityServices_Setup_6.2_act1.exe",
+  "sha256": "c70a77a6f9b91683e89884fae5d72b1d20d8bf1aaa2e0acbc10e6f69be39ec26",
+  "tamano": 353064
  }
 }
