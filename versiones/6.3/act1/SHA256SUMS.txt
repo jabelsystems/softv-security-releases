@@ -1,0 +1,2 @@
+8adf70bcbfe9fc32cce9b0196bb3a49765b12b227ded1447a4bff251c547348a  SoftvSecurityServices_V6.3_act1.zip
+dfdbdebcf3354b439d63bea8db4c46b0f9166c2f71add00620077cbf8ad25bbd  SoftvSecurityServices_Setup_6.3_act1.exe

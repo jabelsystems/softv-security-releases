@@ -1,18 +1,18 @@
 {
  "producto": "SoftvSecurityServices",
  "canal": "estable",
- "version": "6.2",
+ "version": "6.3",
  "act": 1,
- "fecha": "2026-12-13T05:54:28Z",
- "notas": "Control real desde la app (además de las consultas): actualizar Softv, instalar actualizaciones de Windows (con avance por parche y reinicio opcional), reiniciar el servidor (crítico: hay que escribir su nombre para confirmar), cancelar el reinicio, reiniciar un servicio, actualizar firmas de Defender y bloquear o desbloquear una IP con vencimiento.\nAvance en vivo: cada acción reporta su progreso (porcentaje y etapa) y la app lo muestra en tiempo real; el resultado llega firmado.\nCandados: solo operadores o administradores; el servidor decide cuáles acepta (opción 69, marcadas con ⚡); los parámetros se validan otra vez en el servidor; los servicios esenciales de Windows y del agente nunca se reinician; no se bloquea la IP de quien administra por escritorio remoto o WinRM; todo queda en incidentes, bitácora y auditoría.\nAl actualizar a 6.2 se activan las acciones de control en servidores que ya tenían órdenes remotas, excepto reiniciar, que se activa a mano en la opción 69.\nApagado detectado al instante: al apagarse Windows de forma ordenada, el servidor avisa a la nube y la app lo marca \"Apagado\" con una sola alerta; al volver, un solo aviso de regreso. Si se apaga sin aviso (corte de luz o de red), la nube lo detecta en unos 5 minutos. Un reinicio pedido desde la app no genera alarma, salvo que no regrese en 15 minutos.\nAutoactualización al instante y visible: el modo predeterminado ahora es automático en cuanto sale (revisa cada hora). Si la ventana está abierta muestra la barra de avance, avisa 30 s antes, se cierra sola y se vuelve a abrir al terminar. El avance también se ve en la app. Quien eligió manual lo conserva.",
+ "fecha": "2026-12-19T00:47:05Z",
+ "notas": "Control remoto administrado desde el portal web o la app: activar o apagar el control, elegir las acciones permitidas (incluido \"reiniciar el servidor\"), el aviso en pantalla y la autoactualización, por servidor. El servidor recibe la configuración en su siguiente ciclo (1-2 min) y la aplica solo; ya no hace falta entrar a la opción 69.\nCandado local (69): en una emergencia, desde el propio servidor se bloquea TODA orden remota aunque el portal la permita. El portal y la app lo ven al momento.\nSe ve en Windows: cuando llega una orden remota aparece un aviso flotante en la sesión de quien esté conectado, con quién la pidió, barra de avance y bitácora; queda también en el visor de eventos (Aplicación, origen SoftvSecurity).\nBitácora en vivo: cada paso de una acción (por ejemplo, cada parche de Windows) llega a la app y al portal como una terminal.\nEstado de versiones: el latido informa la versión de Softv (y si hay una nueva) y cuántos parches de Windows faltan (revisión en segundo plano cada 12 h), con aviso de reinicio pendiente.\nActualizaciones pendientes como tabla (KB, título, tipo, tamaño) en la app y el portal.\nSalidas limpias: sin errores crudos de PowerShell, sin rutas internas, sin líneas repetidas ni texto cortado.\nAlta sin preguntas: el portal da un comando de una línea (-Conectar CÓDIGO -UrlApi … -Autoriza …) para conectar el servidor.\nEl servidor envía el resumen de su revisión: controles bien, por mejorar y críticos.",
  "paquete": {
-  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.2/act1/SoftvSecurityServices_V6.2_act1.zip",
-  "sha256": "7ace54b298dd680258d3710ea30f759f106c3e9e1348f563e280060519506ab8",
-  "tamano": 279785
+  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.3/act1/SoftvSecurityServices_V6.3_act1.zip",
+  "sha256": "8adf70bcbfe9fc32cce9b0196bb3a49765b12b227ded1447a4bff251c547348a",
+  "tamano": 290870
  },
  "instalador": {
-  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.2/act1/SoftvSecurityServices_Setup_6.2_act1.exe",
-  "sha256": "c70a77a6f9b91683e89884fae5d72b1d20d8bf1aaa2e0acbc10e6f69be39ec26",
-  "tamano": 353064
+  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.3/act1/SoftvSecurityServices_Setup_6.3_act1.exe",
+  "sha256": "dfdbdebcf3354b439d63bea8db4c46b0f9166c2f71add00620077cbf8ad25bbd",
+  "tamano": 359885
  }
 }
