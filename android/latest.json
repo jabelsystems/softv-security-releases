@@ -1,18 +1,21 @@
 {
  "producto": "SoftvSecurityApp",
- "codigo": 3,
- "version": "1.1.0",
+ "codigo": 4,
+ "version": "1.2.0",
  "obligatoria": true,
- "fecha": "2026-12-13T06:09:38Z",
+ "fecha": "2026-12-19T00:55:39Z",
  "notas": [
-  "Control real: actualizar Softv y Windows, reiniciar el servidor o un servicio, firmas de Defender y bloquear/desbloquear IPs, con avance en vivo.",
-  "Detecta \"Windows apagado\" y \"Reiniciando\" con una sola alerta y avisa cuando vuelve.",
-  "Avance de la actualización de Softv en el servidor visible en la app."
+  "Ajustes del servidor desde la app (administradores): activa el control remoto, elige qué acciones se permiten (incluido reiniciar), el aviso en pantalla y la autoactualización. Ya no hace falta ir al servidor.",
+  "Bitácora en vivo: ves lo que hace el servidor paso a paso, como una terminal.",
+  "Versiones y parches de un vistazo: Softv al día o con versión nueva, Windows Update al día o con pendientes, con botón para instalar.",
+  "Resumen de seguridad: controles bien, por mejorar y críticos.",
+  "Alta de servidor desde la app con un comando de una línea.",
+  "Resultados más claros: tablas (parches) y texto que ya no se corta. Arreglos visuales en pestañas y calificación."
  ],
  "apk": {
-  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/android/1.1.0/SoftvSecurity.apk",
-  "sha256": "6707ebb2c489a77edbfcd6849115e3454e03d7207f7a013da66f2b7564d91141",
-  "tamano": 3557016,
+  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/android/1.2.0/SoftvSecurity.apk",
+  "sha256": "39407a363d7c066712fc4bc25fae5d1da52b2cb0284dd16dbbd01d5a9afa1a03",
+  "tamano": 3589784,
   "certSha256": "dbc0f52bf24b0511e1503a64ac6cee723bc688fbbfb285532f6973001ba22118"
  }
 }
