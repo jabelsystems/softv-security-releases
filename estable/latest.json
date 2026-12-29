@@ -2,17 +2,17 @@
  "producto": "SoftvSecurityServices",
  "canal": "estable",
  "version": "6.3",
- "act": 1,
- "fecha": "2026-12-19T00:47:05Z",
- "notas": "Control remoto administrado desde el portal web o la app: activar o apagar el control, elegir las acciones permitidas (incluido \"reiniciar el servidor\"), el aviso en pantalla y la autoactualización, por servidor. El servidor recibe la configuración en su siguiente ciclo (1-2 min) y la aplica solo; ya no hace falta entrar a la opción 69.\nCandado local (69): en una emergencia, desde el propio servidor se bloquea TODA orden remota aunque el portal la permita. El portal y la app lo ven al momento.\nSe ve en Windows: cuando llega una orden remota aparece un aviso flotante en la sesión de quien esté conectado, con quién la pidió, barra de avance y bitácora; queda también en el visor de eventos (Aplicación, origen SoftvSecurity).\nBitácora en vivo: cada paso de una acción (por ejemplo, cada parche de Windows) llega a la app y al portal como una terminal.\nEstado de versiones: el latido informa la versión de Softv (y si hay una nueva) y cuántos parches de Windows faltan (revisión en segundo plano cada 12 h), con aviso de reinicio pendiente.\nActualizaciones pendientes como tabla (KB, título, tipo, tamaño) en la app y el portal.\nSalidas limpias: sin errores crudos de PowerShell, sin rutas internas, sin líneas repetidas ni texto cortado.\nAlta sin preguntas: el portal da un comando de una línea (-Conectar CÓDIGO -UrlApi … -Autoriza …) para conectar el servidor.\nEl servidor envía el resumen de su revisión: controles bien, por mejorar y críticos.",
+ "act": 2,
+ "fecha": "2026-12-29T19:00:34Z",
+ "notas": "Copias en lote = un solo aviso: cuando aparecen muchos archivos nuevos o cambiados en la misma revisión (una copia de respaldo, una publicación del sitio), se reporta UN incidente con el total, la carpeta, ejemplos y quién estaba conectado (RDP o consola). Un archivo suelto sigue alertando como antes (posible webshell).\nIIS compilando ASP.NET (csc/vbc/cvtres del .NET Framework con archivos temporales) ya no es \"Crítica\": queda como aviso. IIS lanzando cmd, PowerShell y similares sigue siendo crítico.\nAprobar cambios desde el portal o la app: nueva acción remota \"Aprobar cambios del sitio\" (lo mismo que la opción 53, con respaldo de la referencia anterior y bitácora en vivo). Se usa desde el centro de atención al reconocer el movimiento.",
  "paquete": {
-  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.3/act1/SoftvSecurityServices_V6.3_act1.zip",
-  "sha256": "8adf70bcbfe9fc32cce9b0196bb3a49765b12b227ded1447a4bff251c547348a",
-  "tamano": 290870
+  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.3/act2/SoftvSecurityServices_V6.3_act2.zip",
+  "sha256": "9c0c41563d5a2a2b3978ec5b1968faca503d59b557f2eb555e15e73e2e9b9ca7",
+  "tamano": 292878
  },
  "instalador": {
-  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.3/act1/SoftvSecurityServices_Setup_6.3_act1.exe",
-  "sha256": "dfdbdebcf3354b439d63bea8db4c46b0f9166c2f71add00620077cbf8ad25bbd",
-  "tamano": 359885
+  "url": "https://raw.githubusercontent.com/jabelsystems/softv-security-releases/main/versiones/6.3/act2/SoftvSecurityServices_Setup_6.3_act2.exe",
+  "sha256": "cc9657a88188065cf24085553aa39b3dd16750ec5e920a4326a8d0b7c4330f3d",
+  "tamano": 361266
  }
 }
